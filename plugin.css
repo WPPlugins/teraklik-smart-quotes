@@ -1,0 +1,36 @@
+.tkdesk{--navy:#10233c;--green:#00745e;font:15px/1.6 Manrope,Arial,sans-serif;color:var(--navy);margin:24px 0;max-width:1200px}
+.tkdesk *{box-sizing:border-box}
+.tkdesk .tkhero{background:var(--navy);color:white;padding:24px;border-radius:14px}
+.tkdesk .tkhero strong{display:block;font-size:26px;letter-spacing:-.5px}
+.tkhero small{color:#a7efd5;font-weight:bold;letter-spacing:2px}
+.tkdesk article{padding:22px;background:white;border:1px solid #d1e4df;border-radius:14px;margin:15px 0}
+.tkdesk h2,.tkdesk h3{font:700 19px/1.3 Manrope,Arial,sans-serif;color:var(--navy);margin:8px 0 14px}
+.tkdesk .tkform{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin:12px 0}
+.tkdesk label{font-size:14px;font-weight:600;max-width:100%}
+.tkdesk input:not([type=hidden]),.tkdesk select,.tkdesk textarea{display:block;padding:8px 10px;border:1px solid #95b3b0;border-radius:6px;max-width:100%;background:white;color:#10233c;font:inherit}
+.tkdesk .tkgo{background:#00745e;color:white;border-radius:7px;border:0;font:700 14px/1.5 Arial;padding:11px 16px;cursor:pointer;text-decoration:none}
+.tkdesk .tkgo:hover{background:#10233c;color:white}
+.tkdesk .tkoverflow{overflow:auto}
+.tkdesk table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;text-align:left;font-size:14px}
+.tkdesk td,.tkdesk th{padding:10px;border:0;border-bottom:1px solid #dbe8e6;min-width:70px;overflow-wrap:anywhere}
+.tkdesk th{background:#eef7f4;color:#10233c}
+.tkdesk .tknote{background:#dcf6ed;color:#075947;padding:14px;border-radius:7px;margin:12px 0}
+.tkdesk .tkerror{background:#fff1e7;color:#913a20;padding:14px}
+.tkdesk summary{cursor:pointer;color:#00745e;font-weight:bold}
+.tkdesk details{margin:14px 0}
+.tkdesk p{font-size:15px;line-height:1.6}
+.tkdesk a{color:#00745e}
+.tkdesk .tkmuted{font-size:13px;color:#42596c}
+.tkdesk code{overflow-wrap:anywhere}
+
+.tkdesk .tkgo:hover,.tkdesk .tkgo:focus {background:#065845;color:white}
+.tkdesk .tkgo:focus-visible {outline:3px solid #438ef0;outline-offset:3px}
+.tkdesk .tkhero {background:linear-gradient(115deg,#10233c 42%,#07594f);box-shadow:0 5px 20px #10233c10}
+.tkdesk article {box-shadow:0 3px 12px #10233c06}
+.tkdesk input[type=checkbox] {display:inline-block;padding:0}
+.tkdesk .tkform label {display:block}
+.tkdesk .tkform textarea {min-width:min(300px,76vw)}
+.tkdesk :is(button,input,select,textarea) {min-height:38px}
+.tkdesk input[type=checkbox] {min-height:0}
+@media(max-width:640px){.tkdesk article{padding:14px}.tkdesk .tkform>*{width:100%}.tkdesk .tkform :is(input:not([type=checkbox]),select,textarea){width:100%}.tkdesk .tkhero strong{font-size:22px}}
+@media print{.tkdesk .tkhero{color:black;background:white}.tkdesk .tkform,.tkdesk button,.tkdesk a{display:none}}
